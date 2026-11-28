@@ -1,6 +1,6 @@
 {
  "daily": {
-  "date": "2026-11-27T16:30:13Z",
+  "date": "2026-11-28T15:56:13Z",
   "ok": true,
   "funds_total": 78,
   "funds_ok": 78,
@@ -11,7 +11,11 @@
   "message": "78/78 fonds relevés",
   "journalier_ok": true,
   "journalier_echecs": [
-   "LU1694790202"
+   "LU0512124107",
+   "FR0011199322",
+   "FR0013087152",
+   "FR0013108982",
+   "FR0014008EI2"
   ],
   "dates_corrigees": 0
  },
