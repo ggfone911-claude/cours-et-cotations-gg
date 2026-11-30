@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-30",
  "source": "Boursorama — tableau PERFORMANCES DU FONDS",
  "data": {
   "FR0013287315": {
@@ -1300,31 +1300,31 @@
   },
   "IE000S1JLOI7": {
    "vl": 149.62,
-   "date": null,
+   "date": "2026-11-26",
    "eom": {
-    "ytd": null,
+    "ytd": 20.05,
     "w1": null,
-    "m1": null,
-    "m6": null,
-    "a1": null,
+    "m1": -2.76,
+    "m6": 10.97,
+    "a1": 24.39,
     "a3": null,
     "a5": null,
     "a10": null
    },
    "gli": {
-    "ytd": null,
-    "w1": null,
-    "m1": null,
-    "m6": null,
-    "a1": null,
+    "ytd": 15.36,
+    "w1": -1.34,
+    "m1": -4.62,
+    "m6": 2.37,
+    "a1": 15.27,
     "a3": null,
     "a5": null,
     "a10": null
    }
   },
   "FR0010871830": {
-   "vl": 203.14,
-   "date": "2026-11-24",
+   "vl": 201.66,
+   "date": "2026-11-25",
    "eom": {
     "ytd": 5.18,
     "w1": null,
