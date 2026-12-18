@@ -1,22 +1,29 @@
 {
  "daily": {
-  "date": "2026-12-17T12:47:09Z",
+  "date": "2026-12-18T12:25:22Z",
   "ok": true,
   "funds_total": 78,
-  "funds_ok": 76,
-  "funds_failed": 2,
+  "funds_ok": 70,
+  "funds_failed": 8,
   "failed_isins": [
-   "FR0010038257",
+   "FR0011461334",
+   "FR0011461326",
+   "LU1585265066",
+   "LU1694790202",
+   "FR0007497813",
+   "LU0512124107",
+   "FR0011199314",
    "FR0010286013"
   ],
   "failed_step": null,
-  "newest_vl_date": "2026-12-16",
-  "message": "76/78 fonds relevés",
+  "newest_vl_date": "2026-12-17",
+  "message": "70/78 fonds relevés",
   "journalier_ok": true,
   "journalier_echecs": [
+   "FR0011199314",
    "FR0010286013"
   ],
-  "dates_corrigees": 15
+  "dates_corrigees": 16
  },
  "monthly": {
   "date": "2026-12-02T04:16:24Z",
